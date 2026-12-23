@@ -1,0 +1,329 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 11922 >>
+stream
+BT /F1 8 Tf 50 812 Td (Procurement | Cloud Data Warehouse Vendor Comparison) Tj ET
+BT /F1 8 Tf 50 30 Td (Page 1) Tj ET
+BT /F2 18 Tf 50.0 779.2 Td (Cloud Data Warehouse Vendor Comparison) Tj ET
+BT /F1 10 Tf 50.0 759.4 Td (Prepared by the Procurement team in September 2025. Prices are list prices per month in USD.) Tj ET
+BT /F1 10 Tf 50.0 744.9 Td (Storage is the amount included in the plan.) Tj ET
+0.6 w 50.0 720.4 m 545.0 720.4 l S
+0.6 w 50.0 701.4 m 545.0 701.4 l S
+0.6 w 50.0 720.4 m 50.0 701.4 l S
+BT /F2 10 Tf 54.0 707.7 Td (Vendor) Tj ET
+0.6 w 163.1 720.4 m 163.1 701.4 l S
+BT /F2 10 Tf 167.1 707.7 Td (Plan) Tj ET
+0.6 w 233.9 720.4 m 233.9 701.4 l S
+BT /F2 10 Tf 237.9 707.7 Td (Monthly price) Tj ET
+0.6 w 311.6 720.4 m 311.6 701.4 l S
+BT /F2 10 Tf 315.6 707.7 Td (Storage) Tj ET
+0.6 w 375.3 720.4 m 375.3 701.4 l S
+BT /F2 10 Tf 379.3 707.7 Td (SLA) Tj ET
+0.6 w 431.9 720.4 m 431.9 701.4 l S
+BT /F2 10 Tf 435.9 707.7 Td (Support) Tj ET
+0.6 w 545.0 720.4 m 545.0 701.4 l S
+0.6 w 50.0 701.4 m 545.0 701.4 l S
+0.6 w 50.0 682.4 m 545.0 682.4 l S
+0.6 w 50.0 701.4 m 50.0 682.4 l S
+BT /F1 10 Tf 54.0 688.7 Td (Contoso Cloud) Tj ET
+0.6 w 163.1 701.4 m 163.1 682.4 l S
+BT /F1 10 Tf 167.1 688.7 Td (Starter) Tj ET
+0.6 w 233.9 701.4 m 233.9 682.4 l S
+BT /F1 10 Tf 237.9 688.7 Td (1,200) Tj ET
+0.6 w 311.6 701.4 m 311.6 682.4 l S
+BT /F1 10 Tf 315.6 688.7 Td (1 TB) Tj ET
+0.6 w 375.3 701.4 m 375.3 682.4 l S
+BT /F1 10 Tf 379.3 688.7 Td (99.5%) Tj ET
+0.6 w 431.9 701.4 m 431.9 682.4 l S
+BT /F1 10 Tf 435.9 688.7 Td (Email) Tj ET
+0.6 w 545.0 701.4 m 545.0 682.4 l S
+0.6 w 50.0 682.4 m 545.0 682.4 l S
+0.6 w 50.0 663.4 m 545.0 663.4 l S
+0.6 w 50.0 682.4 m 50.0 663.4 l S
+BT /F1 10 Tf 54.0 669.7 Td (Contoso Cloud) Tj ET
+0.6 w 163.1 682.4 m 163.1 663.4 l S
+BT /F1 10 Tf 167.1 669.7 Td (Business) Tj ET
+0.6 w 233.9 682.4 m 233.9 663.4 l S
+BT /F1 10 Tf 237.9 669.7 Td (4,800) Tj ET
+0.6 w 311.6 682.4 m 311.6 663.4 l S
+BT /F1 10 Tf 315.6 669.7 Td (10 TB) Tj ET
+0.6 w 375.3 682.4 m 375.3 663.4 l S
+BT /F1 10 Tf 379.3 669.7 Td (99.9%) Tj ET
+0.6 w 431.9 682.4 m 431.9 663.4 l S
+BT /F1 10 Tf 435.9 669.7 Td (24/7 chat) Tj ET
+0.6 w 545.0 682.4 m 545.0 663.4 l S
+0.6 w 50.0 663.4 m 545.0 663.4 l S
+0.6 w 50.0 644.4 m 545.0 644.4 l S
+0.6 w 50.0 663.4 m 50.0 644.4 l S
+BT /F1 10 Tf 54.0 650.7 Td (Contoso Cloud) Tj ET
+0.6 w 163.1 663.4 m 163.1 644.4 l S
+BT /F1 10 Tf 167.1 650.7 Td (Enterprise) Tj ET
+0.6 w 233.9 663.4 m 233.9 644.4 l S
+BT /F1 10 Tf 237.9 650.7 Td (14,500) Tj ET
+0.6 w 311.6 663.4 m 311.6 644.4 l S
+BT /F1 10 Tf 315.6 650.7 Td (50 TB) Tj ET
+0.6 w 375.3 663.4 m 375.3 644.4 l S
+BT /F1 10 Tf 379.3 650.7 Td (99.99%) Tj ET
+0.6 w 431.9 663.4 m 431.9 644.4 l S
+BT /F1 10 Tf 435.9 650.7 Td (Dedicated TAM) Tj ET
+0.6 w 545.0 663.4 m 545.0 644.4 l S
+0.6 w 50.0 644.4 m 545.0 644.4 l S
+0.6 w 50.0 625.4 m 545.0 625.4 l S
+0.6 w 50.0 644.4 m 50.0 625.4 l S
+BT /F1 10 Tf 54.0 631.7 Td (Fabrikam Data) Tj ET
+0.6 w 163.1 644.4 m 163.1 625.4 l S
+BT /F1 10 Tf 167.1 631.7 Td (Starter) Tj ET
+0.6 w 233.9 644.4 m 233.9 625.4 l S
+BT /F1 10 Tf 237.9 631.7 Td (950) Tj ET
+0.6 w 311.6 644.4 m 311.6 625.4 l S
+BT /F1 10 Tf 315.6 631.7 Td (500 GB) Tj ET
+0.6 w 375.3 644.4 m 375.3 625.4 l S
+BT /F1 10 Tf 379.3 631.7 Td (99.5%) Tj ET
+0.6 w 431.9 644.4 m 431.9 625.4 l S
+BT /F1 10 Tf 435.9 631.7 Td (Email) Tj ET
+0.6 w 545.0 644.4 m 545.0 625.4 l S
+0.6 w 50.0 625.4 m 545.0 625.4 l S
+0.6 w 50.0 606.4 m 545.0 606.4 l S
+0.6 w 50.0 625.4 m 50.0 606.4 l S
+BT /F1 10 Tf 54.0 612.7 Td (Fabrikam Data) Tj ET
+0.6 w 163.1 625.4 m 163.1 606.4 l S
+BT /F1 10 Tf 167.1 612.7 Td (Business) Tj ET
+0.6 w 233.9 625.4 m 233.9 606.4 l S
+BT /F1 10 Tf 237.9 612.7 Td (3,900) Tj ET
+0.6 w 311.6 625.4 m 311.6 606.4 l S
+BT /F1 10 Tf 315.6 612.7 Td (5 TB) Tj ET
+0.6 w 375.3 625.4 m 375.3 606.4 l S
+BT /F1 10 Tf 379.3 612.7 Td (99.9%) Tj ET
+0.6 w 431.9 625.4 m 431.9 606.4 l S
+BT /F1 10 Tf 435.9 612.7 Td (Phone \(business hours\)) Tj ET
+0.6 w 545.0 625.4 m 545.0 606.4 l S
+0.6 w 50.0 606.4 m 545.0 606.4 l S
+0.6 w 50.0 587.4 m 545.0 587.4 l S
+0.6 w 50.0 606.4 m 50.0 587.4 l S
+BT /F1 10 Tf 54.0 593.7 Td (Fabrikam Data) Tj ET
+0.6 w 163.1 606.4 m 163.1 587.4 l S
+BT /F1 10 Tf 167.1 593.7 Td (Enterprise) Tj ET
+0.6 w 233.9 606.4 m 233.9 587.4 l S
+BT /F1 10 Tf 237.9 593.7 Td (11,800) Tj ET
+0.6 w 311.6 606.4 m 311.6 587.4 l S
+BT /F1 10 Tf 315.6 593.7 Td (40 TB) Tj ET
+0.6 w 375.3 606.4 m 375.3 587.4 l S
+BT /F1 10 Tf 379.3 593.7 Td (99.95%) Tj ET
+0.6 w 431.9 606.4 m 431.9 587.4 l S
+BT /F1 10 Tf 435.9 593.7 Td (24/7 phone) Tj ET
+0.6 w 545.0 606.4 m 545.0 587.4 l S
+0.6 w 50.0 587.4 m 545.0 587.4 l S
+0.6 w 50.0 568.4 m 545.0 568.4 l S
+0.6 w 50.0 587.4 m 50.0 568.4 l S
+BT /F1 10 Tf 54.0 574.7 Td (Tailspin Analytics) Tj ET
+0.6 w 163.1 587.4 m 163.1 568.4 l S
+BT /F1 10 Tf 167.1 574.7 Td (Standard) Tj ET
+0.6 w 233.9 587.4 m 233.9 568.4 l S
+BT /F1 10 Tf 237.9 574.7 Td (2,100) Tj ET
+0.6 w 311.6 587.4 m 311.6 568.4 l S
+BT /F1 10 Tf 315.6 574.7 Td (2 TB) Tj ET
+0.6 w 375.3 587.4 m 375.3 568.4 l S
+BT /F1 10 Tf 379.3 574.7 Td (99.9%) Tj ET
+0.6 w 431.9 587.4 m 431.9 568.4 l S
+BT /F1 10 Tf 435.9 574.7 Td (Email) Tj ET
+0.6 w 545.0 587.4 m 545.0 568.4 l S
+0.6 w 50.0 568.4 m 545.0 568.4 l S
+0.6 w 50.0 549.4 m 545.0 549.4 l S
+0.6 w 50.0 568.4 m 50.0 549.4 l S
+BT /F1 10 Tf 54.0 555.7 Td (Tailspin Analytics) Tj ET
+0.6 w 163.1 568.4 m 163.1 549.4 l S
+BT /F1 10 Tf 167.1 555.7 Td (Premium) Tj ET
+0.6 w 233.9 568.4 m 233.9 549.4 l S
+BT /F1 10 Tf 237.9 555.7 Td (6,700) Tj ET
+0.6 w 311.6 568.4 m 311.6 549.4 l S
+BT /F1 10 Tf 315.6 555.7 Td (20 TB) Tj ET
+0.6 w 375.3 568.4 m 375.3 549.4 l S
+BT /F1 10 Tf 379.3 555.7 Td (99.95%) Tj ET
+0.6 w 431.9 568.4 m 431.9 549.4 l S
+BT /F1 10 Tf 435.9 555.7 Td (24/7 chat) Tj ET
+0.6 w 545.0 568.4 m 545.0 549.4 l S
+0.6 w 50.0 549.4 m 545.0 549.4 l S
+0.6 w 50.0 530.4 m 545.0 530.4 l S
+0.6 w 50.0 549.4 m 50.0 530.4 l S
+BT /F1 10 Tf 54.0 536.7 Td (Tailspin Analytics) Tj ET
+0.6 w 163.1 549.4 m 163.1 530.4 l S
+BT /F1 10 Tf 167.1 536.7 Td (Ultimate) Tj ET
+0.6 w 233.9 549.4 m 233.9 530.4 l S
+BT /F1 10 Tf 237.9 536.7 Td (18,900) Tj ET
+0.6 w 311.6 549.4 m 311.6 530.4 l S
+BT /F1 10 Tf 315.6 536.7 Td (100 TB) Tj ET
+0.6 w 375.3 549.4 m 375.3 530.4 l S
+BT /F1 10 Tf 379.3 536.7 Td (99.99%) Tj ET
+0.6 w 431.9 549.4 m 431.9 530.4 l S
+BT /F1 10 Tf 435.9 536.7 Td (Dedicated TAM) Tj ET
+0.6 w 545.0 549.4 m 545.0 530.4 l S
+0.6 w 50.0 530.4 m 545.0 530.4 l S
+0.6 w 50.0 511.4 m 545.0 511.4 l S
+0.6 w 50.0 530.4 m 50.0 511.4 l S
+BT /F1 10 Tf 54.0 517.7 Td (Litware Warehouse) Tj ET
+0.6 w 163.1 530.4 m 163.1 511.4 l S
+BT /F1 10 Tf 167.1 517.7 Td (Basic) Tj ET
+0.6 w 233.9 530.4 m 233.9 511.4 l S
+BT /F1 10 Tf 237.9 517.7 Td (800) Tj ET
+0.6 w 311.6 530.4 m 311.6 511.4 l S
+BT /F1 10 Tf 315.6 517.7 Td (250 GB) Tj ET
+0.6 w 375.3 530.4 m 375.3 511.4 l S
+BT /F1 10 Tf 379.3 517.7 Td (99.0%) Tj ET
+0.6 w 431.9 530.4 m 431.9 511.4 l S
+BT /F1 10 Tf 435.9 517.7 Td (Community forum) Tj ET
+0.6 w 545.0 530.4 m 545.0 511.4 l S
+0.6 w 50.0 511.4 m 545.0 511.4 l S
+0.6 w 50.0 492.4 m 545.0 492.4 l S
+0.6 w 50.0 511.4 m 50.0 492.4 l S
+BT /F1 10 Tf 54.0 498.7 Td (Litware Warehouse) Tj ET
+0.6 w 163.1 511.4 m 163.1 492.4 l S
+BT /F1 10 Tf 167.1 498.7 Td (Pro) Tj ET
+0.6 w 233.9 511.4 m 233.9 492.4 l S
+BT /F1 10 Tf 237.9 498.7 Td (3,200) Tj ET
+0.6 w 311.6 511.4 m 311.6 492.4 l S
+BT /F1 10 Tf 315.6 498.7 Td (8 TB) Tj ET
+0.6 w 375.3 511.4 m 375.3 492.4 l S
+BT /F1 10 Tf 379.3 498.7 Td (99.5%) Tj ET
+0.6 w 431.9 511.4 m 431.9 492.4 l S
+BT /F1 10 Tf 435.9 498.7 Td (Email) Tj ET
+0.6 w 545.0 511.4 m 545.0 492.4 l S
+0.6 w 50.0 492.4 m 545.0 492.4 l S
+0.6 w 50.0 473.4 m 545.0 473.4 l S
+0.6 w 50.0 492.4 m 50.0 473.4 l S
+BT /F1 10 Tf 54.0 479.7 Td (Litware Warehouse) Tj ET
+0.6 w 163.1 492.4 m 163.1 473.4 l S
+BT /F1 10 Tf 167.1 479.7 Td (Scale) Tj ET
+0.6 w 233.9 492.4 m 233.9 473.4 l S
+BT /F1 10 Tf 237.9 479.7 Td (9,600) Tj ET
+0.6 w 311.6 492.4 m 311.6 473.4 l S
+BT /F1 10 Tf 315.6 479.7 Td (30 TB) Tj ET
+0.6 w 375.3 492.4 m 375.3 473.4 l S
+BT /F1 10 Tf 379.3 479.7 Td (99.95%) Tj ET
+0.6 w 431.9 492.4 m 431.9 473.4 l S
+BT /F1 10 Tf 435.9 479.7 Td (24/7 phone) Tj ET
+0.6 w 545.0 492.4 m 545.0 473.4 l S
+0.6 w 50.0 473.4 m 545.0 473.4 l S
+0.6 w 50.0 454.4 m 545.0 454.4 l S
+0.6 w 50.0 473.4 m 50.0 454.4 l S
+BT /F1 10 Tf 54.0 460.7 Td (Adatum Lake) Tj ET
+0.6 w 163.1 473.4 m 163.1 454.4 l S
+BT /F1 10 Tf 167.1 460.7 Td (Lite) Tj ET
+0.6 w 233.9 473.4 m 233.9 454.4 l S
+BT /F1 10 Tf 237.9 460.7 Td (1,050) Tj ET
+0.6 w 311.6 473.4 m 311.6 454.4 l S
+BT /F1 10 Tf 315.6 460.7 Td (1 TB) Tj ET
+0.6 w 375.3 473.4 m 375.3 454.4 l S
+BT /F1 10 Tf 379.3 460.7 Td (99.5%) Tj ET
+0.6 w 431.9 473.4 m 431.9 454.4 l S
+BT /F1 10 Tf 435.9 460.7 Td (Email) Tj ET
+0.6 w 545.0 473.4 m 545.0 454.4 l S
+0.6 w 50.0 454.4 m 545.0 454.4 l S
+0.6 w 50.0 435.4 m 545.0 435.4 l S
+0.6 w 50.0 454.4 m 50.0 435.4 l S
+BT /F1 10 Tf 54.0 441.7 Td (Adatum Lake) Tj ET
+0.6 w 163.1 454.4 m 163.1 435.4 l S
+BT /F1 10 Tf 167.1 441.7 Td (Plus) Tj ET
+0.6 w 233.9 454.4 m 233.9 435.4 l S
+BT /F1 10 Tf 237.9 441.7 Td (5,300) Tj ET
+0.6 w 311.6 454.4 m 311.6 435.4 l S
+BT /F1 10 Tf 315.6 441.7 Td (15 TB) Tj ET
+0.6 w 375.3 454.4 m 375.3 435.4 l S
+BT /F1 10 Tf 379.3 441.7 Td (99.9%) Tj ET
+0.6 w 431.9 454.4 m 431.9 435.4 l S
+BT /F1 10 Tf 435.9 441.7 Td (24/7 chat) Tj ET
+0.6 w 545.0 454.4 m 545.0 435.4 l S
+0.6 w 50.0 435.4 m 545.0 435.4 l S
+0.6 w 50.0 416.4 m 545.0 416.4 l S
+0.6 w 50.0 435.4 m 50.0 416.4 l S
+BT /F1 10 Tf 54.0 422.7 Td (Adatum Lake) Tj ET
+0.6 w 163.1 435.4 m 163.1 416.4 l S
+BT /F1 10 Tf 167.1 422.7 Td (Max) Tj ET
+0.6 w 233.9 435.4 m 233.9 416.4 l S
+BT /F1 10 Tf 237.9 422.7 Td (16,200) Tj ET
+0.6 w 311.6 435.4 m 311.6 416.4 l S
+BT /F1 10 Tf 315.6 422.7 Td (80 TB) Tj ET
+0.6 w 375.3 435.4 m 375.3 416.4 l S
+BT /F1 10 Tf 379.3 422.7 Td (99.99%) Tj ET
+0.6 w 431.9 435.4 m 431.9 416.4 l S
+BT /F1 10 Tf 435.9 422.7 Td (Dedicated TAM) Tj ET
+0.6 w 545.0 435.4 m 545.0 416.4 l S
+0.6 w 50.0 416.4 m 545.0 416.4 l S
+0.6 w 50.0 397.4 m 545.0 397.4 l S
+0.6 w 50.0 416.4 m 50.0 397.4 l S
+BT /F1 10 Tf 54.0 403.7 Td (Proseware DB) Tj ET
+0.6 w 163.1 416.4 m 163.1 397.4 l S
+BT /F1 10 Tf 167.1 403.7 Td (Small) Tj ET
+0.6 w 233.9 416.4 m 233.9 397.4 l S
+BT /F1 10 Tf 237.9 403.7 Td (700) Tj ET
+0.6 w 311.6 416.4 m 311.6 397.4 l S
+BT /F1 10 Tf 315.6 403.7 Td (200 GB) Tj ET
+0.6 w 375.3 416.4 m 375.3 397.4 l S
+BT /F1 10 Tf 379.3 403.7 Td (99.0%) Tj ET
+0.6 w 431.9 416.4 m 431.9 397.4 l S
+BT /F1 10 Tf 435.9 403.7 Td (Email) Tj ET
+0.6 w 545.0 416.4 m 545.0 397.4 l S
+0.6 w 50.0 397.4 m 545.0 397.4 l S
+0.6 w 50.0 378.4 m 545.0 378.4 l S
+0.6 w 50.0 397.4 m 50.0 378.4 l S
+BT /F1 10 Tf 54.0 384.7 Td (Proseware DB) Tj ET
+0.6 w 163.1 397.4 m 163.1 378.4 l S
+BT /F1 10 Tf 167.1 384.7 Td (Medium) Tj ET
+0.6 w 233.9 397.4 m 233.9 378.4 l S
+BT /F1 10 Tf 237.9 384.7 Td (2,600) Tj ET
+0.6 w 311.6 397.4 m 311.6 378.4 l S
+BT /F1 10 Tf 315.6 384.7 Td (4 TB) Tj ET
+0.6 w 375.3 397.4 m 375.3 378.4 l S
+BT /F1 10 Tf 379.3 384.7 Td (99.5%) Tj ET
+0.6 w 431.9 397.4 m 431.9 378.4 l S
+BT /F1 10 Tf 435.9 384.7 Td (Phone \(business hours\)) Tj ET
+0.6 w 545.0 397.4 m 545.0 378.4 l S
+0.6 w 50.0 378.4 m 545.0 378.4 l S
+0.6 w 50.0 359.4 m 545.0 359.4 l S
+0.6 w 50.0 378.4 m 50.0 359.4 l S
+BT /F1 10 Tf 54.0 365.7 Td (Proseware DB) Tj ET
+0.6 w 163.1 378.4 m 163.1 359.4 l S
+BT /F1 10 Tf 167.1 365.7 Td (Large) Tj ET
+0.6 w 233.9 378.4 m 233.9 359.4 l S
+BT /F1 10 Tf 237.9 365.7 Td (7,900) Tj ET
+0.6 w 311.6 378.4 m 311.6 359.4 l S
+BT /F1 10 Tf 315.6 365.7 Td (25 TB) Tj ET
+0.6 w 375.3 378.4 m 375.3 359.4 l S
+BT /F1 10 Tf 379.3 365.7 Td (99.9%) Tj ET
+0.6 w 431.9 378.4 m 431.9 359.4 l S
+BT /F1 10 Tf 435.9 365.7 Td (24/7 phone) Tj ET
+0.6 w 545.0 378.4 m 545.0 359.4 l S
+BT /F2 14 Tf 50.0 337.0 Td (Recommendation) Tj ET
+BT /F1 10 Tf 50.0 321.6 Td (Procurement recommends Fabrikam Data Business for the analytics team pilot, offering the lowest) Tj ET
+BT /F1 10 Tf 50.0 307.1 Td (price among plans with a 99.9% SLA and at least 5 TB of storage. Contract negotiations must be) Tj ET
+BT /F1 10 Tf 50.0 292.6 Td (completed by November 30, 2025.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000012235 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+12371
+%%EOF

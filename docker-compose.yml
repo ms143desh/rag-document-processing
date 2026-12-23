@@ -1,0 +1,53 @@
+name: rag-document-processing
+
+services:
+  api:
+    build:
+      context: .
+      args:
+        INSTALL_LOCAL_EMBEDDINGS: ${INSTALL_LOCAL_EMBEDDINGS:-false}
+    image: rag-document-processing:latest
+    container_name: rag-document-processing-api
+    env_file: .env
+    environment:
+      DATA_DIR: /app/data
+      # Empty MONGODB_URI in .env -> use the bundled MongoDB container below
+      MONGODB_URI: ${MONGODB_URI:-mongodb://mongodb:27017/?directConnection=true}
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    volumes:
+      - rag_data:/app/data
+    depends_on:
+      mongodb:
+        condition: service_healthy
+        required: false
+    restart: unless-stopped
+
+  # Only started with the "mongodb" profile (start.sh enables it when VECTOR_STORE=mongodb and MONGODB_URI is empty)
+  mongodb:
+    image: mongodb/mongodb-atlas-local:8.0
+    profiles: ["mongodb"]
+    container_name: rag-document-processing-mongodb
+    # Fixed hostname: mongodb-atlas-local names its replica set after the hostname and stores it in /data/db.
+    # A random (per-container) hostname makes a restarted container reject its own data ("not primary").
+    hostname: mongodb
+    stop_grace_period: 60s
+    ports:
+      - "127.0.0.1:${MONGODB_PORT:-27017}:27017"
+    volumes:
+      - mongodb_data:/data/db
+      - mongodb_config:/data/configdb
+      - mongodb_mongot:/data/mongot   # search/vector index definitions and data
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/runner", "healthcheck"]
+      interval: 5s
+      timeout: 30s
+      start_period: 60s
+      retries: 30
+    restart: unless-stopped
+
+volumes:
+  rag_data:
+  mongodb_data:
+  mongodb_config:
+  mongodb_mongot:

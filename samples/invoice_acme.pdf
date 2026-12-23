@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 886 >>
+stream
+BT /F1 10 Tf 14 TL 50 790 Td (ACME Corp) Tj T* (1 Main Street, Springfield, IL 62701, USA) Tj T* (billing@acme-corp.example) Tj T* () Tj T* (INVOICE) Tj T* () Tj T* (Invoice Number: INV-2026-0042) Tj T* (Invoice Date: December 16, 2025) Tj T* (Payment due: January 15, 2026) Tj T* () Tj T* (Bill To:) Tj T* (Contoso Ltd) Tj T* (500 Market Avenue, Seattle, WA 98101, USA) Tj T* (accounts@contoso.example) Tj T* () Tj T* (Description                        Qty    Unit Price     Total) Tj T* (Consulting hours                    10      USD 100.00   USD 1,000.00) Tj T* (Cloud hosting \(December\)             1      USD 250.00   USD   250.00) Tj T* () Tj T* (Subtotal: USD 1,250.00) Tj T* (Sales Tax \(8%\): USD 100.00) Tj T* (Total Amount Due: USD 1,350.00) Tj T* () Tj T* (Payment Terms: Net 30) Tj T* (Please pay by bank transfer to account 123-456-789 \(Springfield Bank\).) Tj T* ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 238 >>
+stream
+BT /F1 10 Tf 14 TL 50 790 Td (Notes) Tj T* (Late payments incur a fee of 1.5% per month on the outstanding balance.) Tj T* (For questions about this invoice contact billing@acme-corp.example.) Tj T* (Thank you for your business.) Tj T* ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000001203 00000 n 
+0000001339 00000 n 
+0000001628 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+1764
+%%EOF

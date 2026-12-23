@@ -1,0 +1,23 @@
+[project]
+name = "rag-document-processing"
+version = "0.1.0"
+description = "AI-powered document processing PoC: RAG Q&A, structured extraction and a tool-calling agent over FastAPI"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "integration: requires a MongoDB with vector search (set MONGODB_TEST_URI)",
+    "eval: golden-set evaluation against real providers (set RUN_EVAL=1)",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]

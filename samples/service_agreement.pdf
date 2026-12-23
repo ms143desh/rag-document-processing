@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1164 >>
+stream
+BT /F1 10 Tf 14 TL 50 790 Td (MASTER SERVICES AGREEMENT) Tj T* () Tj T* (This Master Services Agreement \(the Agreement\) is entered into on March 1, 2026) Tj T* (\(the Effective Date\) by and between:) Tj T* () Tj T* (Contoso Ltd, a Washington corporation, 500 Market Avenue, Seattle, WA 98101 \(the Client\), and) Tj T* (ACME Corp, an Illinois corporation, 1 Main Street, Springfield, IL 62701 \(the Provider\).) Tj T* () Tj T* (1. SERVICES) Tj T* (The Provider shall deliver software consulting and cloud hosting services as described) Tj T* (in each Statement of Work. The Provider shall maintain 99.9% monthly service availability.) Tj T* () Tj T* (2. TERM AND RENEWAL) Tj T* (The Agreement has an initial term of 24 months starting on the Effective Date and ends) Tj T* (on February 28, 2028. It renews automatically for successive 12-month periods unless) Tj T* (either party gives written notice of non-renewal at least 60 days before the end of the term.) Tj T* () Tj T* (3. FEES AND PAYMENT) Tj T* (The Client shall pay a monthly retainer of USD 5,000. Invoices are payable within 30 days.) Tj T* (Late payments bear interest of 1.5% per month.) Tj T* ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 851 >>
+stream
+BT /F1 10 Tf 14 TL 50 790 Td (4. TERMINATION) Tj T* (Either party may terminate this Agreement for convenience with 90 days written notice.) Tj T* (Either party may terminate immediately if the other party materially breaches the) Tj T* (Agreement and fails to cure the breach within 30 days of written notice.) Tj T* () Tj T* (5. CONFIDENTIALITY) Tj T* (Each party shall keep the other party's Confidential Information strictly confidential) Tj T* (during the term and for 3 years after termination.) Tj T* () Tj T* (6. LIABILITY) Tj T* (Each party's total liability is limited to the fees paid in the 12 months preceding the claim.) Tj T* () Tj T* (7. GOVERNING LAW) Tj T* (This Agreement is governed by the laws of the State of Washington, USA.) Tj T* () Tj T* (Signed: Jane Doe, CEO, Contoso Ltd        Signed: John Smith, COO, ACME Corp) Tj T* ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000001482 00000 n 
+0000001618 00000 n 
+0000002520 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+2656
+%%EOF
