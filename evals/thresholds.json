@@ -1,0 +1,12 @@
+{
+  "hit_rate": {"min": 0.9},
+  "mrr": {"min": 0.75},
+  "context_recall": {"min": 0.9},
+  "citation_accuracy": {"min": 0.9},
+  "answer_accuracy": {"min": 0.85},
+  "correctness": {"min": 0.85},
+  "faithfulness": {"min": 0.9},
+  "refusal_accuracy": {"min": 0.8},
+  "false_refusal_rate": {"max": 0.1},
+  "latency_p95_ms": {"max": 10000}
+}

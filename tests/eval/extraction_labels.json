@@ -1,0 +1,40 @@
+{
+  "invoice_acme.pdf": {
+    "schema_name": "invoice",
+    "expected": {
+      "invoice_number": "INV-2026-0042",
+      "invoice_date": "2025-12-16",
+      "due_date": "2026-01-15",
+      "vendor.name": "ACME Corp",
+      "customer.name": "Contoso Ltd",
+      "currency": "USD",
+      "subtotal": 1250.0,
+      "tax": 100.0,
+      "total": 1350.0,
+      "payment_terms": "Net 30"
+    }
+  },
+  "invoice_globex.pdf": {
+    "schema_name": "invoice",
+    "expected": {
+      "invoice_number": "GX-7781",
+      "invoice_date": "2026-02-03",
+      "due_date": "2026-03-05",
+      "vendor.name": "Globex Logistics GmbH",
+      "customer.name": "Contoso Ltd",
+      "currency": "EUR",
+      "subtotal": 4000.0,
+      "tax": 760.0,
+      "total": 4760.0
+    }
+  },
+  "service_agreement.pdf": {
+    "schema_name": "contract",
+    "expected": {
+      "effective_date": "2026-03-01",
+      "expiration_date": "2028-02-28",
+      "governing_law": "Washington",
+      "confidentiality": true
+    }
+  }
+}
